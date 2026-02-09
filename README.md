@@ -1,8 +1,7 @@
 # Datopia-VR
 
 ## Run the Project
-
-1. Go to the project folder:
+Go to the project folder:
 cd vr-globe
 Install dependencies (first time only):
 
